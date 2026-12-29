@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menos accidentes, más colisiones · Vía de datos</title>
+<link rel="stylesheet" href="estilo.css"><script defer src="js/d3.min.js"></script><script defer src="js/datos.js"></script><script defer src="js/visualizaciones.js"></script></head>
+<body><a class="skip" href="#tendencia">Saltar a los gráficos</a>
+<header><nav><a class="marca" href="#inicio"><img src="assets/logo-uoc.png" width="64" height="48" alt="UOC"><span>Vía de datos</span></a><div id="nav"><a href="#tendencia">Evolución</a><a href="#balance">Balance</a><a href="#redes">Países</a><a href="#espana">España</a><a href="#personas">Víctimas</a><a href="#epilogo">2026</a><a href="#fuentes">Fuentes</a></div></nav><div id="avance"></div></header>
+<main id="inicio">
+<div class="hero">
+  <img class="foto" src="assets/ave.jpg" alt="Un tren AVE en la línea de alta velocidad de Barcelona a Figueres" fetchpriority="high">
+  <div class="portada">
+    <small>Seguridad ferroviaria en Europa <span>2015–2025</span></small>
+    <h1>Menos accidentes,<br><em>más colisiones.</em></h1>
+    <p>¿Cómo puede bajar la tasa de accidentes y subir la de colisiones? Un recorrido por los datos de 27 países europeos.</p>
+    <div class="autor">Por <b>Luis López Esteso</b></div>
+    <a class="cta" href="#tendencia"><span aria-hidden="true">↓</span> Leer el reportaje</a>
+  </div>
+  <a class="credito" href="#foto">Maçanet-Massanes · Foto de Peter elektro</a>
+</div>
+<noscript>Activa JavaScript para consultar los gráficos y las tablas.</noscript>
+<section id="tendencia" aria-label="Evolución de la seguridad ferroviaria">
+  <div class="pasajes">
+    <div id="recuento" class="pasaje"><small>01 / Evolución</small>
+<h2>¿Más accidentes significan más peligro?</h2>
+<p>En 2020 se registraron 1.392 accidentes significativos. En 2025 fueron 1.526. Antes de sacar conclusiones, mira cuánto circularon los trenes.</p>
+<p>Los accidentes aumentaron un <b>9,63 %</b>. Los kilómetros recorridos por los trenes crecieron un <b>20,45 %</b>.</p>
+<a href="#trienios">¿Y por kilómetro recorrido? ↓</a></div>
+<div id="trienios" class="pasaje"><small>La distancia importa</small><h2>Más tráfico, menos accidentes por kilómetro</h2>
+<p>Por cada millón de trenes-km hubo un <b>8,99 % menos</b> de accidentes en 2025 que en 2020. Cada tren que recorre 100 kilómetros aporta 100 trenes-km.</p>
+<p>Para que un año excepcional pese menos, comparemos los tres primeros años de la serie con los tres últimos. En cada trienio dividimos los accidentes por la distancia recorrida.</p>
+<a href="#contraste">¿Qué ocurre con las colisiones? ↓</a></div>
+  </div>
+  <div class="escenario">
+    <h3>Accidentes y circulación en 27 países</h3>
+    <div class="escala">Índice 2015 = 100 · Un valor de 110 indica un aumento del 10 %.</div>
+    <div id="medidas" aria-label="Etapas del gráfico" role="group"></div>
+    <div id="serie"></div>
+    <div class="fuente">Fuente: ERA · Common Safety Indicators · Elaboración propia</div>
+  </div>
+</section>
+<div id="contraste">
+  <small>2015–2017 frente a 2023–2025</small>
+  <h2>Las colisiones siguieron el camino contrario</h2>
+  <p>En el conjunto de los 27 países, las colisiones pasaron de 363 a 480. Incluso al ajustar por la distancia recorrida, su frecuencia aumentó.</p>
+  <div id="comparativa"></div>
+  <p class="nota">Tasas por 100 millones de trenes-km. Las colisiones forman parte del total de accidentes significativos. La categoría incluye también colisiones con obstáculos.</p>
+  <div id="tablaAnual"></div>
+  <a href="#balance">Descomponer el cambio ↓</a></div><section class="cap cascada" id="balance" aria-label="02 / 27 países">
+<div class="lectura"><div class="escena"><small>02 / 27 países</small><h2>Dos descensos cambian el balance</h2><p>La tasa conjunta pasó de <b>47,16 a 37,36</b>. Sigue los escalones desde arriba. Cada uno suma o resta lo que cambió un tipo de accidente.</p><p>Los accidentes a personas por material rodante en movimiento y los de pasos a nivel restaron juntos <b>10,07</b> por cada 100 millones de trenes-km. Solo esas dos caídas ya superan el descenso neto de 9,80.</p><p>Las colisiones añadieron 0,63. Por eso su aumento puede pasar inadvertido en el total.</p><a href="#redes">¿Cuántos países siguen ese patrón? ↓</a></div></div>
+<div class="lienzo"><h3>Del primer trienio al último</h3><div class="escala">Accidentes por 100 millones de trenes-km · 2015–2017 frente a 2023–2025</div>
+<div class="salto"></div><div class="fuente">Fuente · ERA, Common Safety Indicators · Elaboración propia</div>
+<button class="repite">Volver a ver la cascada</button><div class="cifras"></div></div></section><section id="redes" class="cap" aria-label="Dos tasas, 27 países">
+<div class="lectura"><div class="escena" id="nueve" data-tab="Patrón europeo"><small>03 / Países</small><h2>Solo nueve de los 27</h2>
+<p>Busca los puntos de arriba a la izquierda. Allí se sitúan los países con menos accidentes y más colisiones por kilómetro. Francia es uno de ellos.</p>
+<p>La tasa de accidentes bajó en 18 redes. Solo en nueve también subió la de colisiones. En el resultado conjunto pesan más las redes donde los trenes recorren más kilómetros.</p><a href="#cinco">¿Dónde está España? ↓</a></div>
+<div class="escena" id="cinco" data-tab="Ambas tasas suben"><small>El cuadrante superior derecho</small><h2>España se mueve en otra dirección</h2>
+<p>En España, Noruega, Portugal, Suecia y Suiza aumentaron las dos tasas. España sumó <b>33 colisiones más</b>, el mayor incremento en número de casos de las 27 redes.</p><p>Selecciona un punto o elige un país para consultar cuánto cambió cada tasa.</p><a href="#espana">Descomponer el cambio español ↓</a></div>
+</div>
+<div class="lienzo"><h3>Dos tasas, 27 países</h3><div class="escala">Cambio por 100 millones de trenes-km · 2015–2017 frente a 2023–2025</div>
+<div class="botonera" role="group" aria-label="Pasos de la lectura"></div>
+<div class="vista"></div><div class="fuente">Fuente · ERA, Common Safety Indicators · Elaboración propia</div></div>
+</section>
+<div class="anexo">
+<details><summary>Explorar las tasas y los recuentos de cada país</summary><div id="detalle-red"><h3>¿Qué hay detrás de cada punto?</h3>
+<label>Consultar país <select id="pais"></select></label><div id="ficha" aria-live="polite"></div></div>
+<p class="nota">El gráfico resta la tasa inicial a la final. Así se pueden incluir las redes que partían de cero. Lituania no registró colisiones en ninguno de los dos trienios.</p>
+<div id="tablaRed"></div></details></div><section class="cap cascada" id="espana" aria-label="04 / España">
+<div class="lectura"><div class="escena"><small>04 / España</small><h2>Las colisiones aportan más de la mitad del aumento</h2><p>En España, los trenes recorrieron un 3,6 % más de kilómetros. Las colisiones pasaron de <b>14 a 47</b>. Partían de una cifra pequeña y su tasa se multiplicó por 3,24.</p><p>La tasa total subió de 23,21 a 32,72. De esos 9,51 accidentes adicionales por 100 millones de trenes-km, las colisiones aportaron 5,24. Eso equivale al <b>55,1 % del incremento neto</b>.</p><p>La tasa española quedó por debajo de la conjunta, de 37,36.</p>
+<p class="matiz">¿También aumentó la mortalidad? Mientras la tasa de accidentes subió un <b>41,0 %</b>, la de fallecidos <b>bajó un 19,8 %</b>. Pasó de 12,86 a 10,32 fallecidos por 100 millones de trenes-km en el conjunto de accidentes de España.</p><a href="#personas">¿Qué cambia para los viajeros? ↓</a></div></div>
+<div class="lienzo"><h3>Del primer trienio al último</h3><div class="escala">Accidentes por 100 millones de trenes-km · 2015–2017 frente a 2023–2025</div>
+<div class="salto"></div><div class="fuente">Fuente · ERA, Common Safety Indicators · Elaboración propia</div>
+<button class="repite">Volver a ver la cascada</button><div class="cifras"></div></div></section><section id="personas" class="cap" aria-label="Quiénes fueron las víctimas">
+<div class="lectura"><div class="escena" id="muertes" data-tab="Todos los accidentes"><small>05 / Víctimas</small><h2>¿Cuántos viajaban en tren?</h2>
+<p>Volvamos a los 27 países y a los once años completos. De las 9.149 personas fallecidas con colectivo identificado, <b>232 eran viajeros</b>. Son el 2,54 %.</p>
+<p>El resto incluye a quienes trabajaban en el ferrocarril y a quienes cruzaban la vía. Fíjate en los cuadrados de color teja. ¿Qué proporción ocuparán si miramos solo las colisiones?</p><a href="#pasajeros">Aislar las colisiones ↓</a></div>
+<div class="escena" id="pasajeros" data-tab="Solo colisiones"><small>Un grupo dentro del total</small><h2>En las colisiones, uno de cada dos</h2>
+<p>De las 196 personas fallecidas en colisiones, <b>99 eran viajeros</b>. Al cambiar el grupo que observamos, el peso de los viajeros pasa del 2,54 % al 50,51 %.</p>
+<p>Estas proporciones describen a quienes fallecieron. Para calcular la probabilidad de morir en un viaje necesitaríamos conocer también cuántos viajes se realizaron.</p><a href="#conclusiones">¿Qué nos dice el balance? ↓</a></div>
+</div>
+<div class="lienzo"><h3>Quiénes fueron las víctimas</h3><div class="escala">27 países · 2015–2025 · Cada cuadrado equivale a cerca del 1 %</div>
+<div class="botonera" role="group" aria-label="Pasos de la lectura"></div>
+<div class="vista"></div><div class="fuente">Fuente · ERA, Common Safety Indicators · Elaboración propia</div></div>
+</section>
+<div class="anexo">
+<div id="detalle-personas"><h3>Las personas y el tipo de accidente</h3><p class="nota">Las categorías describen a quién afectó el accidente. Para estimar el riesgo individual haría falta saber cuántas personas de cada grupo estuvieron expuestas. La clasificación tampoco atribuye responsabilidades.</p>
+<div id="tablaPersonas"></div>
+<details><summary>Explorar los accidentes de cada colectivo</summary><label>Colectivo <select id="grupo"></select></label><div class="botonera" id="gravedad"></div><div id="arbol"></div></details></div>
+</div><div id="conclusiones" role="region" aria-labelledby="titular-cierre">
+<small>Conclusiones · 2015–2017 frente a 2023–2025</small>
+<h2 id="titular-cierre">Menos accidentes, más colisiones. ¿Y en España?</h2>
+<p>En el conjunto de los 27 países, dos indicadores medidos por kilómetro recorrido siguieron direcciones opuestas.</p>
+<div class="resumen-tasas">
+<div><strong>−20,78 %</strong>Tasa de accidentes</div>
+<div><strong>+20,13 %</strong>Tasa de colisiones</div>
+</div>
+<p class="resumen-es"><strong>55,1 %</strong><span>En España <b>subieron las dos tasas</b>. Las colisiones aportaron el 55,1 % del aumento neto de la tasa de accidentes.</span></p>
+<p class="remate">Para saber dónde ha mejorado la seguridad, hay que preguntar qué accidentes han disminuido y en qué países.</p>
+<a href="#epilogo">Epílogo · España en 2026 ↓</a>
+</div>
+<div id="epilogo">
+<small>Epílogo / España · 2026</small>
+<h2>El año que queda fuera de la serie</h2>
+<p>En España, el aumento de la tasa de colisiones ya era visible al cierre de 2025. Los accidentes de <a href="https://www.lamoncloa.gob.es/consejodeministros/ruedas/Paginas/2026/20260127-transcripcion-rueda-prensa-ministros.aspx">Adamuz, en Córdoba</a>, en enero de 2026, y de <a href="https://www.lamoncloa.gob.es/presidente/actividades/Paginas/2026/281026-sanchez-visita-accidente-tren.aspx">Urda, en Toledo</a>, en octubre, ocurrieron después.</p>
+<p>¿Cómo cambiará el balance cuando se incorpore 2026? Para calcularlo necesitaremos los registros anuales completos, la clasificación oficial de los accidentes y los kilómetros recorridos por los trenes.</p>
+<p>Los dos sucesos quedan fuera de todos los gráficos. La tendencia histórica tampoco permite explicar qué ocurrió en cada uno.</p>
+
+<a href="#fuentes">Consultar fuentes y método ↓</a></div></main>
+<footer id="fuentes"><small>Fuentes y método</small><h2>Cómo se hizo el análisis</h2>
+<p>Gráficos con <a href="js/d3-LICENSE">D3.js 7.9</a> · Autor · Luis López Esteso · Visualización de Datos · UOC</p>
+<p>Fuente principal · <a href="https://www.era.europa.eu/cs/node/3180">Agencia Ferroviaria de la Unión Europea, Common Safety Indicators 2006–2025</a>. Selección de 27 países europeos, incluidos Noruega y Suiza. Elaboración propia sobre los años 2015–2025. Las tasas conjuntas dividen la suma de accidentes entre la suma de exposición.</p>
+<p>El total oficial es de 9.150 fallecidos. El desglose de Italia en 2019 recoge una persona menos. Los porcentajes usan 9.149 fallecidos clasificados y 7.098 heridos graves. Las tablas utilizadas carecen de desglose por género.</p>
+<p>Las cascadas descomponen el cambio de la tasa total en seis diferencias de tasas. Se calcula con cifras sin redondear. En Suiza, en 2021, las categorías suman dos casos más que el total oficial. Se mantiene el total oficial para la serie anual. Ese año queda fuera de ambas cascadas.</p>
+<p id="nota-chequia"><b>Comparabilidad de los datos de Chequia.</b> La circulación que recoge la ERA para este país pasó de 178,2 millones de trenes-km en 2022 a 345,5 en 2023. La serie por sí sola no permite explicar el salto. El reportaje conserva los 27 países. <span id="efecto"></span></p>
+<div id="uso-ia">
+<details><summary>Uso de inteligencia artificial generativa</summary>
+<p>Durante el desarrollo del proyecto se han utilizado ChatGPT y Codex (OpenAI) como asistentes de programación en los siguientes ámbitos.</p>
+<ul>
+<li><b>Preparación de datos.</b> Apoyo en la implementación del proceso ETL mediante Python.</li>
+<li><b>Análisis exploratorio.</b> Asistencia en la programación de cálculos, la transformación de variables y la validación de resultados.</li>
+<li><b>Desarrollo web.</b> Apoyo en la implementación de gráficos con D3.js, transiciones, interactividad y diseño adaptable.</li>
+</ul>
+<p>El código generado se ha revisado y ajustado de forma iterativa, comprobando la coherencia de los resultados y el correcto funcionamiento de las visualizaciones.</p>
+<p>La IA también propuso el orden del relato y preparó un borrador del guion.</p>
+<p>Diciembre de 2026 · OpenAI · <a href="https://chatgpt.com/">ChatGPT</a> y <a href="https://openai.com/codex/">Codex</a>.</p>
+</details></div>
+<p><span id="foto">Fotografía de portada: <a href="https://commons.wikimedia.org/wiki/File:Hochgeschwindigkeitszug_Spanien_Class_103_AVE_Siemens_Macanet-Massanes.JPG">Peter elektro, Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Encuadre y degradado mediante CSS.</span></p><p><a href="https://github.com/UOC-LuisLopezEsteso/Practica-Visualizacion-de-datos/blob/main/notebooks/01_ETL.ipynb">Metodología</a> · <a href="LICENSE">Licencia del código</a> · <a href="https://github.com/UOC-LuisLopezEsteso/Practica-Visualizacion-de-datos">Código en GitHub</a> · <a href="#inicio">Volver arriba ↑</a></p><p>Proyecto académico de Visualización de Datos. El <a href="https://www.uoc.edu/es/marca">logotipo de la Universitat Oberta de Catalunya</a> pertenece a la UOC y queda fuera de la licencia del código.</p></footer>
+</body></html>

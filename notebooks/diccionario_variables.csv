@@ -1,0 +1,105 @@
+Tabla,Granularidad,Variable,Significado,Rol,Unidad,Procedencia,Agregacion
+seguridad_ferroviaria,Country × Year,Country,Código de país utilizado por ERA,Dimensión,categoría,ERA / etiqueta propia,Filtrar o agrupar
+seguridad_ferroviaria,Country × Year,Year,Año de referencia,Dimensión,año,ERA / etiqueta propia,Filtrar o agrupar
+seguridad_ferroviaria,Country × Year,N00,Total de accidentes significativos,Medida original,accidentes,Table 0 · N00,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,N01,Colisiones,Medida original,accidentes,Table 0 · N01,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,N02,Descarrilamientos,Medida original,accidentes,Table 0 · N02,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,N03,Pasos a nivel,Medida original,accidentes,Table 0 · N03,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,N04,Accidentes a personas por material rodante en movimiento,Medida original,accidentes,Table 0 · N04,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,N05,Incendios,Medida original,accidentes,Table 0 · N05,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,N06,Otros accidentes,Medida original,accidentes,Table 0 · N06,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,N10,Tasa oficial de accidentes significativos,Medida original,sucesos/millón trenes-km,Table 0 · N10,No aditiva; recalcular usando recuento y R01
+seguridad_ferroviaria,Country × Year,I00,Total de sucesos precursores,Medida original,sucesos,Table 3 · I00,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,I01,Carriles rotos,Medida original,sucesos,Table 3 · I01,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,I02,Deformaciones de vía,Medida original,sucesos,Table 3 · I02,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,I03,Fallos de señalización del lado inseguro,Medida original,sucesos,Table 3 · I03,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,I04,Señales rebasadas en peligro (SPAD),Medida original,sucesos,Table 3 · I04,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,I05,Ruedas rotas,Medida original,sucesos,Table 3 · I05,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,I06,Ejes rotos,Medida original,sucesos,Table 3 · I06,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,I10,Tasa oficial de precursores,Medida original,sucesos/millón trenes-km,Table 3 · I10,No aditiva; recalcular usando recuento y R01
+seguridad_ferroviaria,Country × Year,I14,Tasa oficial de SPAD,Medida original,sucesos/millón trenes-km,Table 3 · I14,No aditiva; recalcular usando recuento y R01
+seguridad_ferroviaria,Country × Year,R01,Circulación ferroviaria total,Medida original,millones de trenes-km,Table 6 · R01,Aditiva en países/años disjuntos
+seguridad_ferroviaria,Country × Year,R05,Circulación de trenes de viajeros,Medida original,millones de trenes-km,Table 6 · R05,Aditiva en países/años disjuntos
+seguridad_ferroviaria,Country × Year,R06,Circulación de trenes de mercancías,Medida original,millones de trenes-km,Table 6 · R06,Aditiva en países/años disjuntos
+seguridad_ferroviaria,Country × Year,R08,Longitud de las líneas,Medida original,km de línea,Table 6 · R08,Semiaditiva; sumar países en el mismo año
+seguridad_ferroviaria,Country × Year,pct_trafico_viajeros,R05/R01 × 100,Medida derivada,%,Cálculo propio: R05/R01 × 100,Recalcular con sumas de R05 y R01
+seguridad_ferroviaria,Country × Year,variacion_trafico_pct,Variación interanual de R01,Medida derivada,%,Cálculo propio: Variación interanual de R01,Recalcular sobre el agregado; base anterior positiva
+seguridad_ferroviaria,Country × Year,pct_accidentes_pasos_nivel,N03/N00 × 100,Medida derivada,%,Cálculo propio: N03/N00 × 100,Recalcular con sumas de N03 y N00
+seguridad_ferroviaria,Country × Year,N031,Pasivos,Medida original,accidentes,Table 0 · N031,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,N032,Activos manuales,Medida original,accidentes,Table 0 · N032,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,N033,Aviso automático al usuario,Medida original,accidentes,Table 0 · N033,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,N034,Protección automática al usuario,Medida original,accidentes,Table 0 · N034,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,N035,Protección desde el lado ferroviario,Medida original,accidentes,Table 0 · N035,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,I041,SPAD que alcanzan el punto de peligro,Medida original,sucesos,Table 3 · I041,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,I042,SPAD que no alcanzan el punto de peligro,Medida original,sucesos,Table 3 · I042,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,TS00,Total de heridos graves,Medida original,personas,Table 1 · TS00,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,TK00,Total de fallecidos,Medida original,personas,Table 2 · TK00,Aditiva en países/años o categorías disjuntos; no sumar total y componentes
+seguridad_ferroviaria,Country × Year,tasa_accidentes_calculada,N00/R01,Medida derivada,accidentes/millón trenes-km,Cálculo propio: N00/R01,Sumar N00 y R01 y dividir
+seguridad_ferroviaria,Country × Year,tasa_precursores_calculada,I00/R01,Medida derivada,sucesos/millón trenes-km,Cálculo propio: I00/R01,Sumar I00 y R01 y dividir
+seguridad_ferroviaria,Country × Year,tasa_spad_calculada,I04/R01,Medida derivada,SPAD/millón trenes-km,Cálculo propio: I04/R01,Sumar I04 y R01 y dividir
+seguridad_ferroviaria,Country × Year,variacion_tasa_accidentes_pct,Variación interanual de la tasa calculada de accidentes,Medida derivada,%,Cálculo propio: Variación interanual de la tasa calculada de accidentes,Recalcular tasas agregadas y variación
+seguridad_ferroviaria,Country × Year,variacion_tasa_precursores_pct,Variación interanual de la tasa calculada de precursores,Medida derivada,%,Cálculo propio: Variación interanual de la tasa calculada de precursores,Recalcular tasas agregadas y variación
+seguridad_ferroviaria,Country × Year,intensidad_circulacion,R01 × 1.000.000 / R08,Medida derivada,trenes-km/km de línea,Cálculo propio: R01 × 1.000.000 / R08,Sumar exposición y longitud en un año; recalcular
+seguridad_ferroviaria,Country × Year,tasa_heridos_graves,TS00/R01,Medida derivada,personas/millón trenes-km,Cálculo propio: TS00/R01,Sumar TS00 y R01 y dividir
+seguridad_ferroviaria,Country × Year,tasa_fallecidos,TK00/R01,Medida derivada,personas/millón trenes-km,Cálculo propio: TK00/R01,Sumar TK00 y R01 y dividir
+seguridad_ferroviaria,Country × Year,pct_spad_punto_peligro,I041/I04 × 100 si desglose válido,Medida derivada,%,Cálculo propio: I041/I04 × 100 si desglose válido,Recalcular con pares válidos; base positiva
+seguridad_ferroviaria,Country × Year,calidad_desglose_accidentes,Marca de calidad o comparabilidad del desglose,Atributo de calidad,estado/bool,Validaciones ETL,Filtrar; resumir como recuento de estados
+seguridad_ferroviaria,Country × Year,calidad_desglose_precursores,Marca de calidad o comparabilidad del desglose,Atributo de calidad,estado/bool,Validaciones ETL,Filtrar; resumir como recuento de estados
+seguridad_ferroviaria,Country × Year,calidad_colectivos_heridos,Marca de calidad o comparabilidad del desglose,Atributo de calidad,estado/bool,Validaciones ETL,Filtrar; resumir como recuento de estados
+seguridad_ferroviaria,Country × Year,calidad_colectivos_fallecidos,Marca de calidad o comparabilidad del desglose,Atributo de calidad,estado/bool,Validaciones ETL,Filtrar; resumir como recuento de estados
+seguridad_ferroviaria,Country × Year,calidad_desglose_spad,Marca de calidad o comparabilidad del desglose,Atributo de calidad,estado/bool,Validaciones ETL,Filtrar; resumir como recuento de estados
+accidentes,Country × Year × Codigo_accidente,Country,Código de país utilizado por ERA,Dimensión,categoría,ERA / etiqueta propia,Filtrar o agrupar
+accidentes,Country × Year × Codigo_accidente,Year,Año de referencia,Dimensión,año,ERA / etiqueta propia,Filtrar o agrupar
+accidentes,Country × Year × Codigo_accidente,Tipo_accidente,Categoría de accidente,Dimensión,categoría,ERA / etiqueta propia,Filtrar o agrupar
+accidentes,Country × Year × Codigo_accidente,Codigo_accidente,Código de la categoría de accidente,Dimensión,categoría,ERA / etiqueta propia,Filtrar o agrupar
+accidentes,Country × Year × Codigo_accidente,Accidentes,Accidentes,Medida original,accidentes,Table 0 · código categoría,Aditiva en combinaciones disjuntas; conservar ausentes
+accidentes,Country × Year × Codigo_accidente,tasa_oficial,Tasa de la categoría,Medida original,sucesos/millón trenes-km,Table 0/3 · tasa CSI de categoría,No aditiva; agregar recuento y exposición única antes de dividir
+accidentes,Country × Year × Codigo_accidente,tasa_calculada,Tasa de la categoría,Medida derivada,sucesos/millón trenes-km,Recuento de categoría/R01,No aditiva; agregar recuento y exposición única antes de dividir
+victimas,Country × Year × Codigo_accidente × Codigo_colectivo,Country,Código de país utilizado por ERA,Dimensión,categoría,ERA / etiqueta propia,Filtrar o agrupar
+victimas,Country × Year × Codigo_accidente × Codigo_colectivo,Year,Año de referencia,Dimensión,año,ERA / etiqueta propia,Filtrar o agrupar
+victimas,Country × Year × Codigo_accidente × Codigo_colectivo,Codigo_accidente,Código de la categoría de accidente,Dimensión,categoría,ERA / etiqueta propia,Filtrar o agrupar
+victimas,Country × Year × Codigo_accidente × Codigo_colectivo,Tipo_accidente,Categoría de accidente,Dimensión,categoría,ERA / etiqueta propia,Filtrar o agrupar
+victimas,Country × Year × Codigo_accidente × Codigo_colectivo,Codigo_colectivo,Código de colectivo,Dimensión,categoría,ERA / etiqueta propia,Filtrar o agrupar
+victimas,Country × Year × Codigo_accidente × Codigo_colectivo,Colectivo,Colectivo afectado,Dimensión,categoría,ERA / etiqueta propia,Filtrar o agrupar
+victimas,Country × Year × Codigo_accidente × Codigo_colectivo,Codigo_heridos,Código CSI original para heridos,Trazabilidad,categoría,ERA / etiqueta propia,Filtrar o agrupar
+victimas,Country × Year × Codigo_accidente × Codigo_colectivo,Codigo_fallecidos,Código CSI original para fallecidos,Trazabilidad,categoría,ERA / etiqueta propia,Filtrar o agrupar
+victimas,Country × Year × Codigo_accidente × Codigo_colectivo,Heridos_graves,Heridos graves,Medida original,personas,Table 1 · código heridos,Aditiva en combinaciones disjuntas; conservar ausentes
+victimas,Country × Year × Codigo_accidente × Codigo_colectivo,Fallecidos,Fallecidos,Medida original,personas,Table 2 · código fallecidos,Aditiva en combinaciones disjuntas; conservar ausentes
+infraestructura,Country × Year,Country,Código de país utilizado por ERA,Dimensión,categoría,ERA / etiqueta propia,Filtrar o agrupar
+infraestructura,Country × Year,Year,Año de referencia,Dimensión,año,ERA / etiqueta propia,Filtrar o agrupar
+infraestructura,Country × Year,T03,Número total de pasos a nivel,Medida original,pasos a nivel,Table 5 · T03,Semiaditiva; sumar países en el mismo año; no sumar categorías solapadas
+infraestructura,Country × Year,T06,Número de pasos activos,Medida original,pasos a nivel,Table 5 · T06,Semiaditiva; sumar países en el mismo año; no sumar categorías solapadas
+infraestructura,Country × Year,T14,Número de pasos pasivos,Medida original,pasos a nivel,Table 5 · T14,Semiaditiva; sumar países en el mismo año; no sumar categorías solapadas
+infraestructura,Country × Year,T15,Número de pasos activos manuales,Medida original,pasos a nivel,Table 5 · T15,Semiaditiva; sumar países en el mismo año; no sumar categorías solapadas
+infraestructura,Country × Year,T07,Total number of active level crossings with automatic user-side warning,Medida original,pasos a nivel,Table 5 · T07,Semiaditiva; sumar países en el mismo año; no sumar categorías solapadas
+infraestructura,Country × Year,T081,Total number of active level crossings with automatic user-side protection,Medida original,pasos a nivel,Table 5 · T081,Semiaditiva; sumar países en el mismo año; no sumar categorías solapadas
+infraestructura,Country × Year,T10,"Total number of active level crossings with automatic user-side protection and warning, and rail-side protection",Medida original,pasos a nivel,Table 5 · T10,Semiaditiva; sumar países en el mismo año; no sumar categorías solapadas
+infraestructura,Country × Year,T08,Total number of active level crossings with automatic user-side protection,Medida original,pasos a nivel,Table 5 · T08,Semiaditiva; sumar países en el mismo año; no sumar categorías solapadas
+infraestructura,Country × Year,T09,Total number of active level crossings with automatic user-side protection and warning,Medida original,pasos a nivel,Table 5 · T09,Semiaditiva; sumar países en el mismo año; no sumar categorías solapadas
+infraestructura,Country × Year,T11,Total number of active level crossings with manual user-side warning,Medida original,pasos a nivel,Table 5 · T11,Semiaditiva; sumar países en el mismo año; no sumar categorías solapadas
+infraestructura,Country × Year,T12,Total number of active level crossings with manual user-side protection,Medida original,pasos a nivel,Table 5 · T12,Semiaditiva; sumar países en el mismo año; no sumar categorías solapadas
+infraestructura,Country × Year,T13,Total number of active level crossings with manual user-side protection and warning,Medida original,pasos a nivel,Table 5 · T13,Semiaditiva; sumar países en el mismo año; no sumar categorías solapadas
+infraestructura,Country × Year,T04,Total number of active and passive level crossings relative to track km,Medida original,pasos/km de vía,Table 5 · T04,No aditiva; recalcular con longitud compatible
+infraestructura,Country × Year,T16,Total number of active level crossings relative to line km,Medida original,pasos/km de línea,Table 5 · T16,No aditiva; recalcular con longitud compatible
+infraestructura,Country × Year,T24,Total number of passive level crossings  relative to line km,Medida original,pasos/km de línea,Table 5 · T24,No aditiva; recalcular con longitud compatible
+infraestructura,Country × Year,T01,Percentage of tracks with Automatic Train Protection (ATP) in operation,Medida original,%,Table 5 · T01,No aditiva; no sumar categorías ni años; usar denominador compatible si existe
+infraestructura,Country × Year,T02,Percentage of train kilometres using operational ATP systems,Medida original,%,Table 5 · T02,No aditiva; no sumar categorías ni años; usar denominador compatible si existe
+infraestructura,Country × Year,TP01,Percentage of tracks with Train Protection Systems (TPSs) in operation providing warning,Medida original,%,Table 5 · TP01,No aditiva; no sumar categorías ni años; usar denominador compatible si existe
+infraestructura,Country × Year,TP02,Percentage of tracks with Train Protection Systems (TPSs) in operation providing warning and automatic stop,Medida original,%,Table 5 · TP02,No aditiva; no sumar categorías ni años; usar denominador compatible si existe
+infraestructura,Country × Year,TP03,Percentage of tracks with Train Protection Systems (TPSs) in operation providing warning and automatic stop and discrete supervision of speed,Medida original,%,Table 5 · TP03,No aditiva; no sumar categorías ni años; usar denominador compatible si existe
+infraestructura,Country × Year,TT01,Percentage of train kilometers run with Train Protection Systems (TPSs) in operation providing warning,Medida original,%,Table 5 · TT01,No aditiva; no sumar categorías ni años; usar denominador compatible si existe
+infraestructura,Country × Year,TT02,Percentage of train kilometers run with Train Protection Systems (TPSs) in operation providing warning and automatic stop,Medida original,%,Table 5 · TT02,No aditiva; no sumar categorías ni años; usar denominador compatible si existe
+infraestructura,Country × Year,TT03,Percentage of train kilometers run with Train Protection Systems (TPSs) in operation providing warning and automatic stop and discrete supervision of speed,Medida original,%,Table 5 · TT03,No aditiva; no sumar categorías ni años; usar denominador compatible si existe
+infraestructura,Country × Year,pct_pasos_activos,T06/T03 × 100 si inventario válido,Medida derivada,%,Cálculo propio: T06/T03 × 100 si inventario válido,Recalcular con inventarios válidos del mismo año
+infraestructura,Country × Year,pct_pasos_pasivos,T14/T03 × 100 si inventario válido,Medida derivada,%,Cálculo propio: T14/T03 × 100 si inventario válido,Recalcular con inventarios válidos del mismo año
+infraestructura,Country × Year,densidad_pasos_por_100km,T03/R08 × 100,Medida derivada,pasos/100 km de línea,Cálculo propio: T03/R08 × 100,Recalcular para un mismo año
+infraestructura,Country × Year,accidentes_por_1000_pasos,N03/T03 × 1.000,Medida derivada,accidentes/1.000 pasos (año),Cálculo propio: N03/T03 × 1.000,Recalcular con recuento e inventario del mismo año; en varios años son pasos-año
+infraestructura,Country × Year,accidentes_por_1000_pasos_pasivos,N031/T14 × 1.000 en casos comparables,Medida derivada,accidentes/1.000 pasos pasivos (año),Cálculo propio: N031/T14 × 1.000 en casos comparables,Recalcular con pares válidos; pasos-año si se acumulan años
+infraestructura,Country × Year,accidentes_por_1000_pasos_activos,(N032+N033+N034+N035)/T06 × 1.000 en casos comparables,Medida derivada,accidentes/1.000 pasos activos (año),Cálculo propio: (N032+N033+N034+N035)/T06 × 1.000 en casos comparables,Recalcular con pares válidos; pasos-año si se acumulan años
+infraestructura,Country × Year,calidad_inventario_pasos,Marca de calidad o comparabilidad del desglose,Atributo de calidad,estado/bool,Validaciones ETL,Filtrar; resumir como recuento de estados
+infraestructura,Country × Year,calidad_inventario_activos,Marca de calidad o comparabilidad del desglose,Atributo de calidad,estado/bool,Validaciones ETL,Filtrar; resumir como recuento de estados
+infraestructura,Country × Year,calidad_desglose_pasos,Marca de calidad o comparabilidad del desglose,Atributo de calidad,estado/bool,Validaciones ETL,Filtrar; resumir como recuento de estados
+infraestructura,Country × Year,detalle_pasos_comparable,Marca de calidad o comparabilidad del desglose,Atributo de calidad,estado/bool,Validaciones ETL,Filtrar; resumir como recuento de estados
+dim_pais,Country,Country,Código de país utilizado por ERA,Dimensión,categoría,ERA / etiqueta propia,Filtrar o agrupar
+dim_pais,Country,Pais,Nombre del país en español,Dimensión,categoría,ERA / etiqueta propia,Filtrar o agrupar
+dim_pais,Country,ISO2,Código ISO 3166-1 alfa-2 para mapas,Dimensión,categoría,ERA / etiqueta propia,Filtrar o agrupar
